@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Archivos de la raíz del proyecto (ignorar desde frontend)
+copilot-agent-prompt.md
+copilot-instructions.md
+requirements.txt
